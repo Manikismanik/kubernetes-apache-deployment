@@ -1,0 +1,16 @@
+kind create cluster --name dev-cluster
+
+kind get clusters
+
+kind get nodes
+
+kubectl apply -f deployements.yml,namespace.yml and service.yml to create these manifest filessss..
+
+kubectl get all -n apache
+
+kubectl describe svc apache-service -n apache
+
+
+kubectl port-forward service/apache-service 8080:80 -n apache
+for exposing the service
+
